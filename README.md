@@ -31,3 +31,9 @@ npm run preview  # 빌드 결과물 미리보기
 
 1. GitHub 저장소의 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 설정합니다.
 2. `main` 브랜치에 푸시하면 [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml)이 자동으로 빌드 후 배포합니다.
+
+## License
+
+Original project materials are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials retain their own terms.
+
+Photographs, screenshots, videos and other visual assets are excluded. All rights in them remain with their respective owners.
