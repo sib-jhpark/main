@@ -23,6 +23,7 @@ function getTabFromHash(): TopTabId {
 }
 
 function ProfileLayout() {
+  const [menuHidden, setMenuHidden] = useState(false);
   const [activeTab, setActiveTab] = useState<TopTabId>(getTabFromHash);
 
   useEffect(() => {
@@ -69,13 +70,13 @@ function ProfileLayout() {
 
   return (
     <div className={`${activeTab === 'sogs' ? 'h-dvh overflow-hidden' : 'min-h-screen'} bg-[#FBFBFD] dark:bg-black text-[#1D1D1F] dark:text-[#F5F5F7] flex flex-col font-sans selection:bg-[#0071E3]/15 selection:text-[#0071E3] transition-colors duration-300`}>
-      <TopNavBar activeTab={activeTab} onSelectTab={handleSelectTab} />
+      {(!menuHidden || activeTab !== 'sogs') && <TopNavBar activeTab={activeTab} onSelectTab={handleSelectTab} />}
 
       <main className={activeTab === 'sogs' ? 'flex-1 min-h-0 w-full' : 'flex-1 w-full max-w-[1120px] mx-auto px-5 sm:px-8 pb-20'}>
         {activeTab === 'two-state-mbrl' ? (
           <TwoStateMbrlPage />
         ) : activeTab === 'sogs' ? (
-          <SogsPage />
+          <SogsPage onScrollMenu={setMenuHidden} />
         ) : activeTab === 'mapf-rl' ? (
           <MapfPage />
         ) : activeTab === 'deck-template' ? (
