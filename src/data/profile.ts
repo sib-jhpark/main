@@ -131,51 +131,41 @@ export const profileData: ProfileData = {
     },
     {
       id: 'search-only-good-stock',
-      title: 'Intrinsic Value Portfolio (SOGS)',
+      title: 'SOGS · SOGH',
+      liveUrl: '#sogs',
       subtitle: {
-        ko: '정규화 소유주 이익(Normalized OEPS) 기반 내재가치 분석 및 개인 ETF 서비스',
-        en: 'Intrinsic value valuation & Direct Indexing personal ETF platform',
+        ko: '주식과 아파트의 가격·가치 비교',
+        en: 'Compare prices and estimated values for stocks and homes',
       },
       category: 'fintech',
       status: 'completed',
       year: '2026',
       featured: true,
       summary: {
-        ko: '종목별 Normalized OEPS·성장률·할인율 기반 내재가치 산출 및 ROE·부채비율·주주이익 펀더멘털 필터링을 통한 Direct Indexing 개인 ETF 구축',
-        en: 'A quantitative value-investing platform computing intrinsic value from Normalized OEPS, growth, and discount rates to construct a Direct Indexing personal ETF.',
+        ko: '국내·미국 종목과 서울·경기 남부 아파트를 탐색하고 가격과 추정 내재가치를 비교합니다.',
+        en: 'Explore Korean and US stocks and apartments in the Seoul metropolitan area.',
       },
       impact: {
-        ko: '내재가치 자동 산출 · 펀더멘털 스크리닝 · Direct Indexing 개인 ETF 파이프라인 구축',
-        en: 'End-to-end intrinsic valuation, fundamental screening & Direct Indexing ETF workflow',
+        ko: '주식 20종목과 아파트 20단지를 직접 비교해 볼 수 있는 체험판',
+        en: 'An interactive sample of 20 stocks and 20 apartment complexes',
       },
       role: {
-        ko: '개인 프로젝트 · 정량 모델링 · 풀스택 개발',
-        en: 'Personal Project · Quantitative Modeling · Full-Stack',
+        ko: '개인 프로젝트 · 데이터 분석 · 풀스택 개발',
+        en: 'Personal project · Data analysis · Full-stack development',
       },
-      tech: ['React', 'TypeScript', 'Tailwind CSS', 'FastAPI', 'Quantitative Finance', 'Recharts'],
+      tech: ['React', 'TypeScript', 'Tailwind CSS', 'FastAPI', 'NAVER Maps'],
       problem: {
-        ko: '소유주 이익 기반 내재가치와 다년간 펀더멘털 건전성의 일관된 비교 및 개인 포트폴리오 반영 과정의 높은 수작업 비용',
-        en: 'Consistently evaluating owner earnings, multi-year fundamentals, and margin of safety across stocks to construct a personal portfolio is slow and error-prone.',
+        ko: '종목과 단지마다 가격의 기준일과 자료의 범위가 달라 비교하기 어렵습니다.',
+        en: 'Prices and financial records vary in coverage and reporting dates.',
       },
       solution: {
-        ko: 'Normalized OEPS·성장률·할인율 내재가치 모델 및 ROE·부채비율 펀더멘털 필터 자동화, 선별 우량주 기반 Direct Indexing 개인 ETF 구성',
-        en: 'Automated Normalized OEPS valuation and fundamental screening (ROE, debt ratio, owner earnings), feeding qualified picks into a Direct Indexing personal ETF.',
+        ko: '기준일과 자료 상태를 가격, 추정 가치, 안전마진과 함께 표시합니다.',
+        en: 'Show dates and data quality alongside prices, estimated values and margins of safety.',
       },
       highlights: [
-        {
-          ko: '종목별 Normalized OEPS(Owners Earning per Share), 성장률, 할인율 기반 내재가치 계산 모델 구축',
-          en: 'Built intrinsic valuation engine using Normalized OEPS, growth rates, and discount rates',
-        },
-        {
-          ko: 'ROE, 부채 비율, 주주이익 등 핵심 펀더멘털 규칙 자동 검증 필터링 구현',
-          en: 'Implemented automated fundamental verification filtering on ROE, leverage, and owner earnings',
-        },
-        {
-          ko: '선별된 내재가치 우량주 기반 Direct Indexing 개인 ETF 포트폴리오 구축',
-          en: 'Constructed personal Direct Indexing ETF from value-screened equities',
-        },
+        { ko: '시장별 종목 검색과 연도별 재무 추이', en: 'Stock filters and annual financial trends' },
+        { ko: '지도에서 단지 탐색과 전용면적별 비교', en: 'Map search and apartment comparisons by floor area' },
       ],
-      githubUrl: 'https://github.com/sib-jhpark/search-only-good-stock-fe',
     },
     {
       id: 'humanoid-two-state-mbrl',
@@ -541,12 +531,6 @@ export const profileData: ProfileData = {
       //   label: { ko: 'MAPF-RL Repo', en: 'MAPF-RL Repo' },
       //   handle: 'mapf-rl-fe',
       //   url: 'https://github.com/sib-jhpark/mapf-rl-fe',
-      // },
-      // {
-      //   id: 'resume',
-      //   label: { ko: 'SOGS Repo', en: 'SOGS Repo' },
-      //   handle: 'search-only-good-stock-fe',
-      //   url: 'https://github.com/sib-jhpark/search-only-good-stock-fe',
       // },
       {
         id: 'linkedin',

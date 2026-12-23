@@ -68,10 +68,10 @@ function ProfileLayout() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FBFBFD] dark:bg-black text-[#1D1D1F] dark:text-[#F5F5F7] flex flex-col font-sans selection:bg-[#0071E3]/15 selection:text-[#0071E3] transition-colors duration-300">
+    <div className={`${activeTab === 'sogs' ? 'h-dvh overflow-hidden' : 'min-h-screen'} bg-[#FBFBFD] dark:bg-black text-[#1D1D1F] dark:text-[#F5F5F7] flex flex-col font-sans selection:bg-[#0071E3]/15 selection:text-[#0071E3] transition-colors duration-300`}>
       <TopNavBar activeTab={activeTab} onSelectTab={handleSelectTab} />
 
-      <main className="flex-1 w-full max-w-[1120px] mx-auto px-5 sm:px-8 pb-20">
+      <main className={activeTab === 'sogs' ? 'flex-1 min-h-0 w-full' : 'flex-1 w-full max-w-[1120px] mx-auto px-5 sm:px-8 pb-20'}>
         {activeTab === 'two-state-mbrl' ? (
           <TwoStateMbrlPage />
         ) : activeTab === 'sogs' ? (
@@ -92,7 +92,7 @@ function ProfileLayout() {
         )}
       </main>
 
-      <Footer onSelectTab={handleSelectTab} />
+      {activeTab !== 'sogs' && <Footer onSelectTab={handleSelectTab} />}
     </div>
   );
 }

@@ -37,3 +37,14 @@ npm run preview  # 빌드 결과물 미리보기
 Original project materials are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials retain their own terms.
 
 Photographs, screenshots, videos and other visual assets are excluded. All rights in them remain with their respective owners.
+
+## SOGS · SOGH 체험판
+
+`#sogs`에서만 `./onboarding/index.html`을 불러옵니다. 홈페이지 빌드와 GitHub Pages 배포에는 검증된 `public/onboarding/` 파일을 그대로 사용합니다.
+
+### 구현 규칙 후보
+
+- 표본 갱신 시 백엔드의 `uv run python -m app.jobs.export_onboarding /tmp/onboarding-new`로 빈 디렉터리에 추출하고 FE의 `demo-data/`를 교체합니다.
+- FE 경로는 `SOGS_FE_DIR`로 지정합니다. Compose 환경에서는 홈페이지에서 `SOGS_FE_CONTAINER=search-only-good-stock-frontend-1 npm run refresh:onboarding`으로 데모를 검사하고 교체합니다.
+- 네이버 지도 Web 서비스 URL에 `https://sib-jhpark.github.io`를 등록합니다. FE에서 브라우저용 Client ID를 설정합니다.
+- `npm run build` 후 변경된 표본과 빌드 파일을 확인하고 이전 번들 삭제까지 함께 커밋합니다.
