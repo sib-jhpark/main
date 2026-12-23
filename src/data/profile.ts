@@ -130,7 +130,7 @@ export const profileData: ProfileData = {
       githubUrl: 'https://github.com/sib-jhpark/mapf-rl-fe',
     },
     {
-      id: 'search-only-good-stock',
+      id: 'sogs',
       title: 'SOGS · SOGH',
       liveUrl: '#sogs',
       subtitle: {

@@ -2,7 +2,8 @@ import { execFileSync } from 'node:child_process';
 import { cpSync, rmSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const cwd = resolve(process.env.SOGS_FE_DIR || '../search-only-good-stock-fe');
+if (!process.env.SOGS_FE_DIR) throw new Error('Set SOGS_FE_DIR to the local frontend directory.');
+const cwd = resolve(process.env.SOGS_FE_DIR);
 const container = process.env.SOGS_FE_CONTAINER;
 if (container) {
   // The Compose frontend has its own node_modules and browser map settings.

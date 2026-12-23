@@ -2,7 +2,7 @@
 
 > **"본질에 집중하는 정제된 미니멀리즘과 구조화된 개발자 포트폴리오"**
 >
-> `jhpark.github.com`은 `search-only-good-stock-fe`의 **Apple 스타일 모던 벤토(Modern Bento) 디자인 시스템**(`Clarity · Deference · Depth`)을 계승하여, 개발자의 이력·프로젝트·기술 스택·글을 군더더기 없이 명료하게 전달하는 개인 프로필 사이트 디자인 양식입니다.
+> `jhpark.github.com`은 **Apple 스타일 모던 벤토(Modern Bento) 디자인 시스템**(`Clarity · Deference · Depth`)을 계승하여, 개발자의 이력·프로젝트·기술 스택·글을 군더더기 없이 명료하게 전달하는 개인 프로필 사이트 디자인 양식입니다.
 
 ---
 
@@ -91,7 +91,7 @@
    - 발행일(`font-mono`) + 제목 + 태그 + 읽기 시간 + 화살표 호버 모션이 결합된 단일 벤토 리스트 카드.
 7. **Contact & Minimalist Footer**
    - Contact 벤토 배너: 이메일 원클릭 복사(`Copied` 인라인 피드백) + GitHub / LinkedIn / Blog 링크 카드.
-   - Footer: `search-only-good-stock-fe`와 동일한 단일 라인 미니멀 푸터(저작권 · 퀵 링크 · KO/EN · Theme 토글).
+   - Footer: 단일 라인 미니멀 푸터(저작권 · 퀵 링크 · KO/EN · Theme 토글).
 
 ---
 

@@ -1,6 +1,6 @@
 # jhpark.github.io
 
-`search-only-good-stock-fe`의 **Apple 스타일 모던 벤토(Modern Bento) 디자인 시스템**을 기반으로 만든 개인 개발자 프로필 사이트 템플릿입니다.
+**Apple 스타일 모던 벤토(Modern Bento) 디자인 시스템**을 기반으로 만든 개인 개발자 프로필 사이트 템플릿입니다.
 
 자세한 디자인 가이드라인은 [DESIGN.md](./DESIGN.md)에서 확인할 수 있습니다.
 
@@ -45,6 +45,6 @@ Photographs, screenshots, videos and other visual assets are excluded. All right
 ### 구현 규칙 후보
 
 - 표본 갱신 시 백엔드의 `uv run python -m app.jobs.export_onboarding /tmp/onboarding-new`로 빈 디렉터리에 추출하고 FE의 `demo-data/`를 교체합니다.
-- FE 경로는 `SOGS_FE_DIR`로 지정합니다. Compose 환경에서는 홈페이지에서 `SOGS_FE_CONTAINER=search-only-good-stock-frontend-1 npm run refresh:onboarding`으로 데모를 검사하고 교체합니다.
+- FE 경로는 `SOGS_FE_DIR`로 지정합니다. Compose 환경에서는 `SOGS_FE_CONTAINER`에 실행 중인 프론트엔드 컨테이너 이름도 지정합니다. 홈페이지에서 `npm run refresh:onboarding`으로 데모를 검사하고 교체합니다.
 - 네이버 지도 Web 서비스 URL에 `https://sib-jhpark.github.io`를 등록합니다. FE에서 브라우저용 Client ID를 설정합니다.
 - `npm run build` 후 변경된 표본과 빌드 파일을 확인하고 이전 번들 삭제까지 함께 커밋합니다.
